@@ -15,7 +15,7 @@
     </style>
     <script>
         const language = (navigator.language || navigator.userLanguage || 'en').split('-')[0].toLowerCase();
-        const map = { ru: 'PRIVACY_POLICY.html', uk: 'PRIVACY_POLICY_UK.html', en: 'PRIVACY_POLICY_EN.html' };
+        const map = { ru: 'PRIVACY_POLICY.html', uk: 'PRIVACY_POLICY_UK.html', en: 'PRIVACY_POLICY_EN.html', de: 'PRIVACY_POLICY_DE.html', pl: 'PRIVACY_POLICY_PL.html' };
         const target = map[language] || 'PRIVACY_POLICY_EN.html';
         if (!window.location.search.includes('noredirect')) {
             window.location.replace(target);
@@ -36,6 +36,8 @@
             <li><a href="PRIVACY_POLICY.html">Русский</a></li>
             <li><a href="PRIVACY_POLICY_UK.html">Українська</a></li>
             <li><a href="PRIVACY_POLICY_EN.html">English</a></li>
+            <li><a href="PRIVACY_POLICY_DE.html">Deutsch</a></li>
+            <li><a href="PRIVACY_POLICY_PL.html">Polski</a></li>
             <li><a href="delete-account.html">Delete Pro Land account</a></li>
         </ul>
     </div>
